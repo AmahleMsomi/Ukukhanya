@@ -1,0 +1,1408 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+
+/* =========================
+   ROOT VARIABLES
+========================= */
+
+:root {
+
+    --crimson: #A41034;
+    --dark-crimson: #7D0C27;
+    --gold: #D4AF37;
+    --black: #1F1F1F;
+    --gray: #5E5E5E;
+    --light-gray: #F6F6F6;
+    --white: #FFFFFF;
+
+    --heading-font: 'Playfair Display', serif;
+    --body-font: 'Poppins', sans-serif;
+
+    --shadow:
+    0 15px 40px rgba(0,0,0,0.12);
+
+    --transition:
+    all .35s ease;
+
+}
+
+
+/* =========================
+   RESET
+========================= */
+
+
+* {
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+
+html {
+
+    scroll-behavior:smooth;
+
+}
+
+
+body {
+
+    font-family:var(--body-font);
+    color:var(--black);
+    line-height:1.7;
+    background:#fff;
+
+}
+
+
+img {
+
+    width:100%;
+    display:block;
+
+}
+
+
+a {
+
+    text-decoration:none;
+    color:inherit;
+
+}
+
+
+ul {
+
+    list-style:none;
+
+}
+
+
+/* =========================
+   GLOBAL
+========================= */
+
+
+.container {
+
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+
+}
+
+
+section {
+
+    padding:90px 0;
+
+}
+
+
+h1,
+h2,
+h3 {
+
+    font-family:var(--heading-font);
+    line-height:1.3;
+
+}
+
+
+h2 {
+
+    font-size:42px;
+
+}
+
+
+h3 {
+
+    font-size:24px;
+
+}
+
+
+p {
+
+    color:var(--gray);
+
+}
+
+
+
+.section-title {
+
+    text-align:center;
+    margin-bottom:50px;
+
+}
+
+
+.section-title h5 {
+
+    color:var(--crimson);
+    letter-spacing:3px;
+    font-size:14px;
+    margin-bottom:15px;
+
+}
+
+
+/* =========================
+   BUTTONS
+========================= */
+
+
+.btn {
+
+    display:inline-block;
+    padding:14px 35px;
+    border-radius:50px;
+    font-weight:600;
+    transition:var(--transition);
+
+}
+
+
+.primary-btn {
+
+    background:var(--crimson);
+    color:white;
+
+}
+
+
+.primary-btn:hover {
+
+    background:var(--dark-crimson);
+    transform:translateY(-5px);
+
+}
+
+
+
+.secondary-btn {
+
+    border:2px solid white;
+    color:white;
+
+}
+
+
+.secondary-btn:hover {
+
+    background:white;
+    color:var(--crimson);
+
+}
+
+
+
+/* =========================
+   NAVIGATION
+========================= */
+
+
+header {
+
+    position:fixed;
+    width:100%;
+    top:0;
+    z-index:1000;
+
+}
+
+
+.navbar {
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 5%;
+    transition:var(--transition);
+
+}
+
+
+.navbar.scrolled {
+
+    background:white;
+    box-shadow:var(--shadow);
+
+}
+
+
+
+.logo {
+
+    display:flex;
+    align-items:center;
+    gap:12px;
+
+}
+
+
+.logo img {
+
+    width:60px;
+    height:60px;
+    object-fit:contain;
+
+}
+
+
+.logo h2 {
+
+    font-size:25px;
+    color:var(--crimson);
+
+}
+
+
+.logo span {
+
+    font-size:12px;
+    color:var(--gray);
+
+}
+
+
+
+.nav-links {
+
+    display:flex;
+    gap:30px;
+
+}
+
+
+
+.nav-links a {
+
+    font-weight:500;
+    position:relative;
+
+}
+
+
+
+.nav-links a::after {
+
+    content:"";
+    position:absolute;
+    bottom:-8px;
+    left:0;
+    width:0%;
+    height:2px;
+    background:var(--gold);
+    transition:.3s;
+
+}
+
+
+.nav-links a:hover::after,
+.nav-links .active::after {
+
+    width:100%;
+
+}
+
+
+.menu-btn {
+
+    display:none;
+    font-size:28px;
+    cursor:pointer;
+
+}
+
+
+
+/* =========================
+   HERO
+========================= */
+
+
+.hero {
+
+    height:100vh;
+    background:
+    url("../images/hero.jpg")
+    center/cover no-repeat;
+
+    position:relative;
+
+    display:flex;
+    align-items:center;
+
+}
+
+.page-hero {
+
+    height:70vh;
+
+    background:
+    url("../images/campus.jpg")
+    center/cover no-repeat;
+
+    position:relative;
+
+    display:flex;
+
+    align-items:center;
+
+}
+
+.overlay {
+
+    position:absolute;
+    inset:0;
+
+    background:
+    linear-gradient(
+    90deg,
+    rgba(0,0,0,.75),
+    rgba(164,16,52,.55)
+    );
+
+}
+
+
+
+.hero-content {
+
+    position:relative;
+    color:white;
+    width:90%;
+    max-width:900px;
+    margin:auto;
+
+}
+
+
+.hero-tag {
+
+    color:var(--gold);
+    letter-spacing:3px;
+    font-weight:600;
+
+}
+
+
+.hero h1 {
+
+    font-size:65px;
+    margin:25px 0;
+
+}
+
+
+.hero h1 span {
+
+    color:var(--gold);
+
+}
+
+
+
+.hero p {
+
+    color:white;
+    font-size:18px;
+    max-width:700px;
+    margin-bottom:40px;
+
+}
+
+
+.hero-buttons {
+
+    display:flex;
+    gap:20px;
+
+}
+
+
+
+/* =========================
+   STATISTICS
+========================= */
+
+
+.stats {
+
+    margin-top:-80px;
+    position:relative;
+
+}
+
+
+.stats .container {
+
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+
+}
+
+
+.stat-card {
+
+    background:white;
+    padding:35px;
+    text-align:center;
+    box-shadow:var(--shadow);
+    border-radius:15px;
+
+}
+
+
+
+.stat-card h2 {
+
+    color:var(--crimson);
+    font-size:45px;
+
+}
+
+
+
+/* =========================
+   ABOUT
+========================= */
+
+
+.grid-2 {
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+    align-items:center;
+
+}
+
+
+.about-preview img {
+
+    border-radius:20px;
+
+}
+
+
+.about-preview h5 {
+
+    color:var(--crimson);
+    letter-spacing:3px;
+
+}
+
+
+.about-preview h2 {
+
+    margin:20px 0;
+
+}
+
+
+
+/* =========================
+   CARDS
+========================= */
+
+
+.cards {
+
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+
+}
+
+
+.card {
+
+    padding:40px 30px;
+    background:white;
+    border-radius:20px;
+    box-shadow:var(--shadow);
+    text-align:center;
+    transition:var(--transition);
+
+}
+
+
+
+.card:hover {
+
+    transform:translateY(-10px);
+
+}
+
+
+.card i {
+
+    font-size:40px;
+    color:var(--crimson);
+    margin-bottom:20px;
+
+}
+
+
+
+/* =========================
+ PROGRAMMES
+========================= */
+
+
+.programmes {
+
+    background:var(--light-gray);
+
+}
+
+
+
+.programme-card {
+
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:var(--shadow);
+    transition:var(--transition);
+
+}
+
+
+.programme-card:hover {
+
+    transform:translateY(-10px);
+
+}
+
+
+
+.programme-card img {
+
+    height:250px;
+    object-fit:cover;
+
+}
+
+
+.programme-card h3 {
+
+    padding:20px 25px 0;
+
+}
+
+
+.programme-card p {
+
+    padding:0 25px 30px;
+
+}
+
+
+
+/* =========================
+ WHY SECTION
+========================= */
+
+
+.why-grid {
+
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:30px;
+
+}
+
+
+.why-grid div {
+
+    text-align:center;
+
+}
+
+
+.why-grid i {
+
+    font-size:45px;
+    color:var(--gold);
+    margin-bottom:20px;
+
+}
+
+
+
+/* =========================
+ CTA
+========================= */
+
+
+.cta {
+
+    background:
+    linear-gradient(
+    135deg,
+    var(--crimson),
+    var(--dark-crimson)
+    );
+
+    text-align:center;
+    color:white;
+
+}
+
+
+.cta h2 {
+
+    color:white;
+
+}
+
+
+.cta p {
+
+    color:white;
+    margin:20px auto 35px;
+    max-width:700px;
+
+}
+
+
+
+/* =========================
+ FOOTER
+========================= */
+
+
+footer {
+
+    background:#151515;
+    color:white;
+    padding-top:70px;
+
+}
+
+
+
+.footer-grid {
+
+    display:grid;
+    grid-template-columns:2fr 1fr 1fr;
+    gap:50px;
+
+}
+
+
+footer h2,
+footer h3 {
+
+    color:white;
+    margin-bottom:20px;
+
+}
+
+
+footer a {
+
+    display:block;
+    margin-bottom:10px;
+    color:#ccc;
+
+}
+
+
+footer a:hover {
+
+    color:var(--gold);
+
+}
+
+
+.copyright {
+
+    margin-top:50px;
+    padding:20px;
+    text-align:center;
+    background:#0d0d0d;
+
+}
+
+
+
+/* =========================
+ SCROLL BUTTON
+========================= */
+
+
+#topBtn {
+
+    position:fixed;
+    bottom:30px;
+    right:30px;
+
+    width:45px;
+    height:45px;
+
+    border:none;
+    border-radius:50%;
+
+    background:var(--crimson);
+    color:white;
+
+    display:none;
+    cursor:pointer;
+
+}
+
+
+/* =========================
+ ANIMATIONS
+========================= */
+
+
+@keyframes fadeUp {
+
+    from {
+
+        opacity:0;
+        transform:translateY(40px);
+
+    }
+
+
+    to {
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+
+
+.reveal {
+
+
+    opacity:1 !important;
+
+    transform:
+    translateY(0) !important;
+
+
+}
+
+
+/* =========================
+ DIRECTORS PAGE FUTURE
+========================= */
+
+
+.director-card {
+
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:var(--shadow);
+
+}
+
+
+.director-card img {
+
+    height:300px;
+    object-fit:cover;
+
+}
+
+
+
+.director-info {
+
+    padding:25px;
+
+}
+
+
+
+/* =========================
+ ADMISSIONS FUTURE
+========================= */
+
+
+.faq-item {
+
+    background:white;
+    padding:20px;
+    margin-bottom:15px;
+    box-shadow:var(--shadow);
+    border-radius:10px;
+
+}
+
+
+
+/* =========================
+ CURRICULUM FUTURE
+========================= */
+
+
+.timeline {
+
+    border-left:3px solid var(--crimson);
+    padding-left:30px;
+
+}
+
+
+.timeline-item {
+
+    margin-bottom:40px;
+
+}
+
+.feature-list {
+
+    margin-top:25px;
+
+}
+
+
+.feature-list li {
+
+    margin-bottom:15px;
+    font-weight:500;
+
+}
+
+
+.feature-list i {
+
+    color:var(--crimson);
+    width:30px;
+
+}
+
+.faq-section {
+
+    background:var(--light-gray);
+
+}
+
+
+.faq-item h3 {
+
+    color:var(--crimson);
+    margin-bottom:10px;
+
+}
+
+/* =========================
+DIRECTORS PAGE
+========================= */
+
+
+director-grid {
+
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+
+}
+
+
+.director-card {
+
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:var(--shadow);
+    transition:var(--transition);
+
+}
+
+
+.director-card:hover {
+
+    transform:translateY(-10px);
+
+}
+
+
+.director-card img {
+
+    height:320px;
+    object-fit:cover;
+
+}
+
+
+.director-info {
+
+    padding:30px;
+
+}
+
+
+.director-info h5 {
+
+    color:var(--crimson);
+    margin:10px 0;
+
+}
+
+
+.social-links {
+
+    margin-top:20px;
+
+}
+
+
+.social-links a {
+
+    display:inline-flex;
+    justify-content:center;
+    align-items:center;
+
+    width:40px;
+    height:40px;
+
+    border-radius:50%;
+
+    background:var(--crimson);
+    color:white;
+
+    margin-right:10px;
+
+}
+
+
+.social-links a:hover {
+
+    background:var(--gold);
+
+}
+
+/* =========================
+CONTACT PAGE
+========================= */
+
+
+.contact-form {
+
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:var(--shadow);
+
+}
+
+
+.form-group {
+
+    margin-bottom:20px;
+
+}
+
+
+.form-group input,
+.form-group textarea {
+
+    width:100%;
+    padding:15px 20px;
+
+    border:1px solid #ddd;
+
+    border-radius:10px;
+
+    font-family:var(--body-font);
+
+    outline:none;
+
+}
+
+
+.form-group input:focus,
+.form-group textarea:focus {
+
+    border-color:var(--crimson);
+
+}
+
+
+
+.map-container {
+
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:var(--shadow);
+
+}
+
+/* =========================
+   BRANDING SYSTEM
+========================= */
+
+
+.brand-text h2 {
+
+    font-size:28px;
+    color:var(--crimson);
+    letter-spacing:1px;
+
+}
+
+
+.brand-text p {
+
+    margin:0;
+
+    font-weight:600;
+
+    color:var(--black);
+
+    font-size:14px;
+
+}
+
+
+.brand-text span {
+
+    font-size:11px;
+
+    color:var(--gray);
+
+}
+
+
+
+
+
+/* School Badge */
+
+
+.school-badge {
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:10px 20px;
+
+    border-radius:50px;
+
+    background:
+    rgba(164,16,52,.08);
+
+    color:var(--crimson);
+
+    font-weight:600;
+
+    margin-bottom:20px;
+
+}
+
+
+
+.school-badge i {
+
+    color:var(--gold);
+
+}
+
+
+
+
+/* Brand divider */
+
+
+.brand-divider {
+
+    width:70px;
+
+    height:4px;
+
+    background:var(--gold);
+
+    margin:20px 0;
+
+}
+
+
+
+
+
+
+/* Director improvements */
+
+
+.director-info h3 {
+
+    color:var(--black);
+
+}
+
+
+.director-info h5 {
+
+    font-size:14px;
+
+    letter-spacing:1px;
+
+    text-transform:uppercase;
+
+}
+
+
+
+
+.director-card {
+
+    position:relative;
+
+}
+
+
+
+
+.director-card::before {
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:5px;
+
+    background:var(--gold);
+
+}
+
+.school-identity {
+
+    text-align:center;
+
+    background:white;
+
+}
+
+
+.school-identity p {
+
+    max-width:700px;
+
+    margin:auto;
+
+}
+
+.role-badge {
+
+display:inline-block;
+
+background:var(--crimson);
+
+color:white;
+
+padding:6px 15px;
+
+border-radius:30px;
+
+font-size:12px;
+
+font-weight:600;
+
+margin:10px 0;
+
+}
+
+/* =========================
+   PAGE LOADER
+========================= */
+
+
+.page-loader {
+
+    position:fixed;
+
+    inset:0;
+
+    background:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:9999;
+
+    transition:
+    opacity .6s ease,
+    visibility .6s ease;
+
+}
+
+
+
+.page-loader.hide {
+
+    opacity:0;
+
+    visibility:hidden;
+
+}
+
+
+
+.loader-content {
+
+    text-align:center;
+
+}
+
+
+
+.loader-logo {
+
+    width:90px;
+
+    height:90px;
+
+    margin:auto;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+
+    border-radius:50%;
+
+
+    background:var(--crimson);
+
+    color:white;
+
+    font-size:35px;
+
+    font-family:var(--heading-font);
+
+    animation:pulse 1.5s infinite;
+
+}
+
+
+
+.loader-content h3 {
+
+    margin-top:20px;
+
+}
+
+
+
+.loader-content p {
+
+    color:var(--gold);
+
+    font-weight:600;
+
+}
+
+
+
+
+
+@keyframes pulse {
+
+
+    0% {
+
+        transform:scale(1);
+
+    }
+
+
+    50% {
+
+        transform:scale(1.15);
+
+    }
+
+
+    100% {
+
+        transform:scale(1);
+
+    }
+
+}
+
+/* =========================
+ PAGE TRANSITIONS
+========================= */
+
+
+body {
+
+    animation:pageFade .7s ease;
+
+}
+
+
+
+@keyframes pageFade {
+
+
+from {
+
+    opacity:0;
+
+}
+
+
+to {
+
+    opacity:1;
+
+}
+
+
+}
+
+/* =========================
+ SCROLL REVEAL
+========================= */
+
+
+.card,
+.programme-card,
+.why-grid div,
+.stat-card,
+.grid-2 > div,
+.section-title {
+
+    opacity:0;
+
+    transform:
+    translateY(40px);
+
+    transition:
+    all .8s ease;
+
+}
