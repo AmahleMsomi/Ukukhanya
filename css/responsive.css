@@ -183,6 +183,21 @@
     }
 
 
+    .director-grid {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .page-hero {
+        min-height: 480px;
+        height: auto;
+        padding: 150px 0 70px;
+    }
+
+    .hero-content {
+        width: 92%;
+    }
+
 }
 
 
@@ -469,4 +484,29 @@
 
     }
 
+    .director-card img {
+
+        height: 300px;
+    }
+
+    .page-hero {
+        min-height: 520px;
+        padding: 130px 0 60px;
+    }
+
+    .page-hero .hero-content {
+        text-align: left;
+    }
+
+    .page-hero h1 {
+        font-size: 34px;
+    }
+
+    .navbar {
+        min-height: 72px;
+    }
+
+    .nav-links {
+        top: 72px;
+    }
 }

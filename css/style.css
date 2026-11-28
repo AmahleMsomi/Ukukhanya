@@ -1401,3 +1401,87 @@ to {
     all .8s ease;
 
 }
+
+/* =========================
+   GLOBAL LAYOUT SAFEGUARDS
+========================= */
+
+body {
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+}
+
+.page-hero {
+    min-height: 520px;
+    height: 70vh;
+    padding: 140px 0 80px;
+}
+
+.page-hero .hero-content {
+    margin-top: 20px;
+}
+
+footer p {
+    color: #ccc;
+}
+
+
+/* =========================
+ DIRECTORS PAGE
+========================= */
+
+.director-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+    align-items: stretch;
+}
+
+.director-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.director-card img {
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+    object-position: center top;
+}
+
+.director-info {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+}
+
+.director-info h3 {
+    margin-bottom: 8px;
+}
+
+.director-info p {
+    margin: 14px 0 0;
+    line-height: 1.8;
+}
+
+.director-info .role-badge,
+.director-info h5 {
+    align-self: flex-start;
+}
+
+.director-info .social-links {
+    margin-top: auto;
+    padding-top: 24px;
+}
+
+.director-info .social-links a {
+    margin-bottom: 0;
+}
+
+.role-badge {
+    display: inline-block;
+}
