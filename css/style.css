@@ -1457,10 +1457,12 @@ footer p {
 }
 
 .director-card img {
-    width: 100%;
+    width: 280px;
     height: 360px;
-    object-fit: cover;
-    object-position: center top;
+    margin: 30px auto 0;
+    object-fit: contain;
+    object-position: center;
+    background: #F6F6F6;
 }
 
 .director-info {
@@ -1494,4 +1496,8 @@ footer p {
 
 .role-badge {
     display: inline-block;
+}
+
+.director-grid {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
 }
