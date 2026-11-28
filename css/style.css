@@ -362,12 +362,7 @@ header {
     position:absolute;
     inset:0;
 
-    background:
-    linear-gradient(
-    90deg,
-    rgba(0,0,0,.75),
-    rgba(164,16,52,.55)
-    );
+    background: rgba(20, 45, 58, 0.78);
 
 }
 
@@ -386,7 +381,7 @@ header {
 
 .hero-tag {
 
-    color:var(--gold);
+    color:#3C4142;
     letter-spacing:3px;
     font-weight:600;
 
@@ -403,7 +398,7 @@ header {
 
 .hero h1 span {
 
-    color:var(--gold);
+    color:#3C4142;
 
 }
 
@@ -720,7 +715,7 @@ footer a {
 
 footer a:hover {
 
-    color:var(--gold);
+    color:#3C4142;
 
 }
 
@@ -1318,7 +1313,7 @@ margin:10px 0;
 
 .loader-content p {
 
-    color:var(--gold);
+    color:#3C4142;
 
     font-weight:600;
 
