@@ -381,10 +381,8 @@ header {
 
 .hero-tag {
 
-    color:#3C4142;
-    letter-spacing:3px;
-    font-weight:600;
-
+    color: #FFFFFF;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
 }
 
 
@@ -398,10 +396,8 @@ header {
 
 .hero h1 span {
 
-    color:#3C4142;
-
+    color: #FFFFFF;
 }
-
 
 
 .hero p {
@@ -413,6 +409,18 @@ header {
 
 }
 
+
+.page-hero h1,
+.page-hero h1 span,
+.page-hero p {
+    color: #FFFFFF;
+}
+
+.hero-content p,
+.page-hero .hero-content p {
+    color: #FFFFFF;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
+}
 
 .hero-buttons {
 
@@ -932,9 +940,11 @@ director-grid {
 
 .director-card img {
 
-    height:320px;
-    object-fit:cover;
-
+    width: 100%;
+    height: 360px;
+    object-fit: contain;
+    object-position: center;
+    background: #F6F6F6;
 }
 
 
